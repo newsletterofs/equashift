@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Equashift</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Equashift</h1>
+      <p class="muted">Add students, rotate monthly — fair assignment guaranteed.</p>
+    </header>
+
+    <main class="grid">
+      <!-- LEFT: Controls -->
+      <section class="card controls">
+        <h2>Add / Select Class</h2>
+
+        <div class="row">
+          <input id="classNameInput" placeholder="Enter class name (e.g. 8A)" />
+          <button id="addClassBtn">Add Class</button>
+        </div>
+
+        <h3>Available Classes</h3>
+        <div id="classList" class="class-list"></div>
+
+        <hr />
+
+        <div id="editorCard" class="card-inner" style="display:none;">
+          <h3 id="editorTitle">Edit Students</h3>
+          <textarea id="studentInput" placeholder="Enter one student name per line"></textarea>
+          <div class="row">
+            <button id="saveStudentsBtn">Save Students</button>
+            <button id="resetClassBtn" class="danger">Reset Class</button>
+          </div>
+          <p class="muted">Editing students resets the rotation and history for that class.</p>
+        </div>
+      </section>
+
+      <!-- RIGHT: Assignments + History -->
+      <section class="card assignments">
+        <h2 id="assignHeader">Duty Assignments</h2>
+
+        <div id="assignCard" style="display:none;">
+          <div class="top-row">
+            <div>
+              <p><strong>Class:</strong> <span id="currentClassName"></span></p>
+              <p><strong>Current Month:</strong> <span id="currentMonth">—</span></p>
+            </div>
+
+            <div class="buttons">
+              <button id="rotateBtn">Rotate ➜ Next Month</button>
+              <button id="saveSnapshotBtn" title="Save current month into history (if not saved)">Save Snapshot</button>
+            </div>
+          </div>
+
+          <div id="assignmentList" class="assignment-list"></div>
+
+          <hr />
+
+          <div class="history-header">
+            <h3>History</h3>
+            <div class="history-controls">
+              <button id="toggleHistoryBtn">Show History ▼</button>
+              <button id="clearHistoryBtn" class="danger">Clear History</button>
+            </div>
+          </div>
+
+          <div id="historyPanel" style="display:none;">
+            <p class="muted">Click a month to view the saved duties for that month.</p>
+            <div id="historyList" class="history-list"></div>
+            <div id="historyMonthView" class="history-month-view" style="display:none;">
+              <h4 id="historyMonthTitle"></h4>
+              <div id="historyMonthTable"></div>
+              <div class="row">
+                <button id="backToHistoryBtn">Back to History</button>
+                <button id="exportMonthBtn">Export Month (CSV)</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="noSelection" class="muted">Select or add a class to start.</div>
+      </section>
+    </main>
+
+    <footer>
+      <p class="muted">Built for schools — fair duty rotation for any class size. Stored locally in your browser.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+    .top-logo {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        width: 120px;   /* Change size if needed */
+        z-index: 1000;
+    }
+</style>
+
+</head>
+<body>
+
+<!-- TOP RIGHT LOGO -->
+<img src="OM LOGO.png" class="top-logo" alt="OM Foundation Logo">
+
+<!-- Your page content starts below -->
+<h1>Welcome to OM Foundation</h1>
+<p>Your content goes here…</p>
+
+</body>
+</html>
